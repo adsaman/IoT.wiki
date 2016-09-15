@@ -1,1 +1,4 @@
-Welcome to the IoT wiki!
+
+# Minimal linux
+
+* http://cmrg.fifthhorseman.net/wiki/debirf
