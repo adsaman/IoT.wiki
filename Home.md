@@ -1,6 +1,7 @@
 
 # Sistemas embebidos
 
+* https://www.yoctoproject.org/
 * http://www.openembedded.org/wiki/Main_Page
 * https://buildroot.org/
 
