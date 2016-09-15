@@ -4,6 +4,7 @@
 * https://www.yoctoproject.org/
 * http://www.openembedded.org/wiki/Main_Page
 * https://buildroot.org/
+* http://www.emdebian.org/
 
 # Sistemas en RAM
 
