@@ -1,5 +1,10 @@
 
-# Minimal linux
+# Sistemas embebidos
+
+* http://www.openembedded.org/wiki/Main_Page
+* https://buildroot.org/
+
+# Sistemas en RAM
 
 * http://cmrg.fifthhorseman.net/wiki/debirf
 
