@@ -3,6 +3,7 @@
 * https://www.yoctoproject.org/
 * https://jmtorres.webs.ull.es/me/2013/01/yocto-poky-y-bitbake/
 * https://jmtorres.webs.ull.es/me/2013/01/crea-tu-propia-distro-de-linux-con-yocto/
+* http://www.jumpnowtek.com/rpi/Raspberry-Pi-Systems-with-Yocto.html
 
 # Otros proyectos
 
