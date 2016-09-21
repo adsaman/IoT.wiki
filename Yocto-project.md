@@ -29,6 +29,10 @@
 
 # Añadiendo soporte para Raspberry Pi
 
+## Documentación
+
+* http://git.yoctoproject.org/cgit/cgit.cgi/meta-raspberrypi/tree/README
+
 1. Clonamos el repo donde está el layer de raspi:
 
         $ git clone git://git.yoctoproject.org/meta-raspberrypi
