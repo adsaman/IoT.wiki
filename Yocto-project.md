@@ -30,13 +30,15 @@
 # Añadiendo soporte para Raspberry Pi
 
 1. Clonamos el repo donde está el layer de raspi:
-```
-git clone git://git.yoctoproject.org/meta-raspberrypi
-Clonar en «meta-raspberrypi»...
-remote: Counting objects: 2847, done.
-remote: Compressing objects: 100% (1543/1543), done.
-remote: Total 2847 (delta 1334), reused 2605 (delta 1092)
-Receiving objects: 100% (2847/2847), 834.04 KiB | 152.00 KiB/s, done.
-Resolving deltas: 100% (1334/1334), done.
-Comprobando la conectividad… hecho.
-```
+
+        $ git clone git://git.yoctoproject.org/meta-raspberrypi
+
+1. Añadimos el nuevo layer en `build/conf/bblayers.conf`:
+
+
+        BBLAYERS ?= " \
+          /home/adrian/git/poky/meta \
+          /home/adrian/git/poky/meta-poky \
+          /home/adrian/git/poky/meta-yocto-bsp \
+          /home/adrian/git/poky/meta-raspberrypi \
+        "
