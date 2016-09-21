@@ -8,7 +8,7 @@
 ## Documentación
 
 * [Quick Start](http://www.yoctoproject.org/docs/2.1/yocto-project-qs/yocto-project-qs.html)
-* [Development Manual](http://www.yoctoproject.org/docs/1.8/dev-manual/dev-manual.html)
+* [Development Manual](http://www.yoctoproject.org/docs/2.1/dev-manual/dev-manual.html)
 
 
 ## Instalación y configuración
