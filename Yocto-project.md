@@ -49,4 +49,4 @@
 
 1. Cambiar la variable MACHINE en `build/conf/local.conf`:
 
-    MACHINE ??= "raspberrypi"
+        MACHINE ??= "raspberrypi"
