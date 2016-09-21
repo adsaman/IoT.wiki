@@ -31,7 +31,7 @@
 
 ## Documentación
 
-* http://git.yoctoproject.org/cgit/cgit.cgi/meta-raspberrypi/tree/README
+* https://github.com/agherzan/meta-raspberrypi
 
 1. Clonamos el repo donde está el layer de raspi:
 
@@ -46,3 +46,7 @@
           /home/adrian/git/poky/meta-yocto-bsp \
           /home/adrian/git/poky/meta-raspberrypi \
         "
+
+1. Cambiar la variable MACHINE en `build/conf/local.conf`:
+
+    MACHINE ??= "raspberrypi"
