@@ -1,7 +1,5 @@
 
-
-
-# Sistemas en RAM
+# Debirf
 
 * http://cmrg.fifthhorseman.net/wiki/debirf
 
