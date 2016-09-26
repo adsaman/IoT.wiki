@@ -2,6 +2,7 @@
 
 * https://buildroot.org/
 * http://free-electrons.com/doc/training/buildroot/buildroot-slides.pdf
+* https://git.busybox.net/buildroot/tree/board/raspberrypi/readme.txt
 
 # Uso
 
