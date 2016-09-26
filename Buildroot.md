@@ -2,3 +2,18 @@
 
 * https://buildroot.org/
 * http://free-electrons.com/doc/training/buildroot/buildroot-slides.pdf
+
+# Uso
+
+Instala las dependencias:
+```
+sudo apt-get install libncurses-dev
+```
+Clona el repo:
+```
+git clone git://git.buildroot.net/buildroot
+```
+Nos movemos a la última versión estable:
+```
+git checkout -b 2016.08.1 2016.08.1
+```
