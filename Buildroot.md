@@ -8,7 +8,7 @@
 
 Instala las dependencias:
 ```
-sudo apt-get install libncurses-dev
+sudo apt-get install libncurses-dev python-matplotlib python-numpy
 ```
 Clona el repo:
 ```
