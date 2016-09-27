@@ -8,3 +8,7 @@
 ## Distribuciones de Linux específicas para Raspberry Pi
 
 * https://github.com/debian-pi/raspbian-ua-netinst/
+
+# Kiosk
+
+* https://github.com/MobilityLab/TransitScreen/wiki/Raspberry-Pi
