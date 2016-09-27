@@ -12,3 +12,4 @@
 # Kiosk
 
 * https://github.com/MobilityLab/TransitScreen/wiki/Raspberry-Pi
+* [Página a mostrar](http://pnteide.meteorologia.sieltec.es/)
