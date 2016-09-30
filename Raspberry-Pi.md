@@ -16,10 +16,15 @@
 
 ## Configuración
 
+```
+
+```
+
 Habilitamos el autologin:
 ```
 root@raspberrypi:/etc/systemd/system/getty@tty1.service.d# cat autologin.conf 
 [Service]
 ExecStart=
 ExecStart=-/sbin/agetty --autologin kiosk --noclear %I $TERM
+root@raspberrypi:/etc/systemd/system/getty@tty1.service.d# sudo systemctl daemon-reload
 ```
