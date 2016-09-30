@@ -21,6 +21,10 @@ Añadimos un usuario para el auto-login:
 sudo adduser kiosk --disabled-password
 ```
 
+Instalamos dependencias:
+```
+sudo apt-get install x11-xserver-utils git unclutter epiphany-browser 
+```
 Clonamos el repo:
 ```
 kiosk@raspberrypi:~ $ git clone https://github.com/adsaman/IoT.git
