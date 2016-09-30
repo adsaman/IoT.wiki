@@ -12,6 +12,7 @@
 # Kiosk
 
 * https://github.com/MobilityLab/TransitScreen/wiki/Raspberry-Pi
+* http://raspberrypi.stackexchange.com/questions/30093/epiphany-browser-in-full-screen-mode
 * [Página a mostrar](http://pnteide.meteorologia.sieltec.es/)
 
 ## Configuración
