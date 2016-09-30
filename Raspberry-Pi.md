@@ -16,8 +16,6 @@
 
 ## Configuración
 
-### Auto-login
-
 Habilitamos el autologin:
 ```
 root@raspberrypi:/etc/systemd/system/getty@tty1.service.d# cat autologin.conf 
