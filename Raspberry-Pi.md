@@ -34,3 +34,17 @@ ExecStart=
 ExecStart=-/sbin/agetty --autologin kiosk --noclear %I $TERM
 root@raspberrypi:/etc/systemd/system/getty@tty1.service.d# sudo systemctl daemon-reload
 ```
+
+Modificamos el fichero .profile:
+```
+kiosk@raspberrypi:~ $ tail .profile
+    fi
+fi
+
+# set PATH so it includes user's private bin if it exists
+if [ -d "$HOME/bin" ] ; then
+    PATH="$HOME/bin:$PATH"
+fi
+
+xinit $HOME/IoT/kiosk/kiosk.sh
+```
