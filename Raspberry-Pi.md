@@ -16,8 +16,14 @@
 
 ## Configuración
 
+Añadimos un usuario para el auto-login:
+```
+sudo adduser kiosk --disabled-password
 ```
 
+Clonamos el repo:
+```
+kiosk@raspberrypi:~ $ git clone https://github.com/adsaman/IoT.git
 ```
 
 Habilitamos el autologin:
