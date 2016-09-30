@@ -23,7 +23,7 @@ sudo adduser kiosk --disabled-password
 
 Instalamos dependencias:
 ```
-sudo apt-get install x11-xserver-utils git unclutter epiphany-browser 
+sudo apt-get install x11-xserver-utils xinit matchbox git unclutter epiphany-browser 
 ```
 Clonamos el repo:
 ```
