@@ -13,3 +13,15 @@
 
 * https://github.com/MobilityLab/TransitScreen/wiki/Raspberry-Pi
 * [Página a mostrar](http://pnteide.meteorologia.sieltec.es/)
+
+## Configuración
+
+### Auto-login
+
+Habilitamos el autologin:
+```
+root@raspberrypi:/etc/systemd/system/getty@tty1.service.d# cat autologin.conf 
+[Service]
+ExecStart=
+ExecStart=-/sbin/agetty --autologin kiosk --noclear %I $TERM
+```
