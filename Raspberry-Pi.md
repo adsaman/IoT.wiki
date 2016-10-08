@@ -39,6 +39,21 @@ Instalamos el paquete que contiene el tema:
 ```
 sudo apt-get install pix-plym-splash
 ```
+### Modificaciones a /boot/config.txt
+
+[Deshabilitamos el BT](http://raspberrypi.stackexchange.com/a/53376/54713) y el audio:
+```
+pi@raspberrypi:~ $ tail /boot/config.txt
+#dtoverlay=lirc-rpi
+
+# Additional overlays and parameters are documented /boot/overlays/README
+
+# Enable audio (loads snd_bcm2835)
+#dtparam=audio=on
+
+# Disable BT
+dtoverlay=pi3-disable-bt
+```
 
 ### Modo kiosko
 
