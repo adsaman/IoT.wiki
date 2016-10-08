@@ -33,6 +33,13 @@ network={
 }
 ```
 
+### Habilitar splash screen
+
+Instalamos el paquete que contiene el tema:
+```
+sudo apt-get install pix-plym-splash
+```
+
 ### Modo kiosko
 
 Añadimos un usuario para el auto-login:
