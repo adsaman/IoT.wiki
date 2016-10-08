@@ -17,6 +17,24 @@
 
 ## Configuración
 
+### Ip estática
+
+* http://raspberrypi.stackexchange.com/questions/39785/dhcpcd-vs-etc-network-interfaces
+
+Con el cambio a Jessie hay que utilizar dhcpcd para configurar las interfaces de red. La configuración por defecto utiliza DHCP en todas las interfaces. Solo necesitamos editar /etc/wpa_supplicant/wpa_supplicant.conf:
+```
+country=ES
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+
+network={
+    ssid="SSID"
+    psk="PASSWORD"
+}
+```
+
+### Modo kiosko
+
 Añadimos un usuario para el auto-login:
 ```
 sudo adduser kiosk --disabled-password
