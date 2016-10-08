@@ -55,6 +55,11 @@ pi@raspberrypi:~ $ tail /boot/config.txt
 dtoverlay=pi3-disable-bt
 ```
 
+Si deshabilitamos el BT también podemos hacer lo propio con el servicio hciuart:
+```
+sudo systemctl disable hciuart
+```
+
 ### Modo kiosko
 
 Añadimos un usuario para el auto-login:
