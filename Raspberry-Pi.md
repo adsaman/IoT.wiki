@@ -60,6 +60,18 @@ Si deshabilitamos el BT también podemos hacer lo propio con el servicio hciuart
 sudo systemctl disable hciuart
 ```
 
+### Pasar /tmp a tmpfs
+
+```
+pi@raspberrypi:~ $ cat /etc/fstab 
+proc            /proc           proc    defaults          0       0
+/dev/mmcblk0p1  /boot           vfat    defaults          0       2
+/dev/mmcblk0p2  /               ext4    defaults,noatime  0       1
+# a swapfile is not a swap partition, no line here
+#   use  dphys-swapfile swap[on|off]  for that
+tmpfs           /tmp            tmpfs   defaults,noatime,size=100m    0 0
+```
+
 ### Modo kiosko
 
 Añadimos un usuario para el auto-login:
