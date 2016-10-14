@@ -41,7 +41,8 @@ sudo apt-get install pix-plym-splash
 ```
 ### Modificaciones a /boot/config.txt
 
-* [Deshabilitamos el BT](http://raspberrypi.stackexchange.com/a/53376/54713)
+Deshabilitamos:
+* [BT](http://raspberrypi.stackexchange.com/a/53376/54713)
 * Audio
 * [Iconos de aviso en la pantalla](https://www.raspberrypi.org/forums/viewtopic.php?t=82373)
 
