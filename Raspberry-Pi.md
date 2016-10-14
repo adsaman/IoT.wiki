@@ -41,7 +41,10 @@ sudo apt-get install pix-plym-splash
 ```
 ### Modificaciones a /boot/config.txt
 
-[Deshabilitamos el BT](http://raspberrypi.stackexchange.com/a/53376/54713) y el audio:
+* [Deshabilitamos el BT](http://raspberrypi.stackexchange.com/a/53376/54713)
+* Audio
+* [Iconos de aviso en la pantalla](https://www.raspberrypi.org/forums/viewtopic.php?t=82373)
+
 ```
 pi@raspberrypi:~ $ tail /boot/config.txt
 #dtoverlay=lirc-rpi
@@ -53,6 +56,10 @@ pi@raspberrypi:~ $ tail /boot/config.txt
 
 # Disable BT
 dtoverlay=pi3-disable-bt
+
+# Removes the warning overlay
+avoid_warnings=1
+
 ```
 
 Si deshabilitamos el BT también podemos hacer lo propio con el servicio hciuart:
