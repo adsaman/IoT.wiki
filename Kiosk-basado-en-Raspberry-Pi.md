@@ -38,7 +38,6 @@ sudo apt-get update
 sudo apt-get install x11-xserver-utils xinit matchbox git unclutter chromium-browser pix-plym-splash
 ```
 
-## Habilitar splash screen
 
 ## Modificaciones a /boot/config.txt
 
@@ -88,12 +87,6 @@ Añadimos un usuario para el auto-login:
 sudo adduser kiosk --disabled-password
 ```
 
-
-Clonamos el repo:
-```
-kiosk@raspberrypi:~ $ git clone https://github.com/adsaman/IoT.git
-```
-
 Habilitamos el autologin:
 ```
 root@raspberrypi:/etc/systemd/system/getty@tty1.service.d# cat autologin.conf 
@@ -101,6 +94,11 @@ root@raspberrypi:/etc/systemd/system/getty@tty1.service.d# cat autologin.conf
 ExecStart=
 ExecStart=-/sbin/agetty --autologin kiosk --noclear %I $TERM
 root@raspberrypi:/etc/systemd/system/getty@tty1.service.d# sudo systemctl daemon-reload
+```
+
+Clonamos el repo:
+```
+kiosk@raspberrypi:~ $ git clone https://github.com/adsaman/IoT.git
 ```
 
 Modificamos el fichero .profile:
@@ -115,4 +113,10 @@ if [ -d "$HOME/bin" ] ; then
 fi
 
 xinit $HOME/IoT/kiosk/kiosk.sh
+```
+
+## Habilitar splash screen
+```
+root@raspberrypi:/usr/share/plymouth/themes# ln -s /home/kiosk/IoT/kiosk/plymouth-pnteide-theme/ pnteide
+root@raspberrypi:/usr/share/plymouth/themes# plymouth-set-default-theme -R pnteide
 ```
