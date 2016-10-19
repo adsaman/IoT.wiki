@@ -11,7 +11,9 @@ Instalamos [Raspbian Jessie Lite](https://www.raspberrypi.org/downloads/raspbian
 sudo dd if=2016-09-23-raspbian-jessie-lite.img of=/dev/mmcblk0 bs=4M
 ```
 
-## Ip estática
+Y seguimos los siguientes pasos:
+
+## Configuración de la red
 
 * http://raspberrypi.stackexchange.com/questions/39785/dhcpcd-vs-etc-network-interfaces
 
