@@ -6,6 +6,8 @@
 
 # Configuración
 
+Instalamos [Raspbian](https://downloads.raspberrypi.org/raspbian_lite_latest) en una SD
+
 ## Ip estática
 
 * http://raspberrypi.stackexchange.com/questions/39785/dhcpcd-vs-etc-network-interfaces
@@ -23,13 +25,17 @@ network={
 }
 ```
 
-### Habilitar splash screen
+## Instalación de paquetes
 
-Instalamos el paquete que contiene el tema:
+Instalamos dependencias:
 ```
-sudo apt-get install pix-plym-splash
+sudo apt-get update
+sudo apt-get install x11-xserver-utils xinit matchbox git unclutter chromium-browser pix-plym-splash
 ```
-### Modificaciones a /boot/config.txt
+
+## Habilitar splash screen
+
+## Modificaciones a /boot/config.txt
 
 Deshabilitamos:
 * [BT](http://raspberrypi.stackexchange.com/a/53376/54713)
@@ -77,10 +83,7 @@ Añadimos un usuario para el auto-login:
 sudo adduser kiosk --disabled-password
 ```
 
-Instalamos dependencias:
-```
-sudo apt-get install x11-xserver-utils xinit matchbox git unclutter chromium-browser
-```
+
 Clonamos el repo:
 ```
 kiosk@raspberrypi:~ $ git clone https://github.com/adsaman/IoT.git
