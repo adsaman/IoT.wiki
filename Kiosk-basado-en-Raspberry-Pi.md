@@ -6,7 +6,10 @@
 
 # Configuración
 
-Instalamos [Raspbian Jessie Lite](https://www.raspberrypi.org/downloads/raspbian/) en una SD.
+Instalamos [Raspbian Jessie Lite](https://www.raspberrypi.org/downloads/raspbian/) en una SD:
+```
+sudo dd if=2016-09-23-raspbian-jessie-lite.img of=/dev/mmcblk0 bs=4M
+```
 
 ## Ip estática
 
