@@ -35,7 +35,7 @@ network={
 Instalamos dependencias:
 ```
 sudo apt-get update
-sudo apt-get install x11-xserver-utils xinit matchbox git unclutter chromium-browser pix-plym-splash
+sudo apt-get install x11-xserver-utils xinit matchbox git unclutter chromium-browser
 ```
 
 
