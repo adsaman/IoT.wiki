@@ -119,4 +119,6 @@ xinit $HOME/IoT/kiosk/kiosk.sh
 ```
 root@raspberrypi:/usr/share/plymouth/themes# ln -s /home/kiosk/IoT/kiosk/plymouth-pnteide-theme/ pnteide
 root@raspberrypi:/usr/share/plymouth/themes# plymouth-set-default-theme -R pnteide
+root@raspberrypi:/usr/share/plymouth/themes# cat /boot/cmdline.txt
+dwc_otg.lpm_enable=0 console=serial0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait quiet splash plymouth.ignore-serial-consoles
 ```
