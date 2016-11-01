@@ -64,7 +64,7 @@ avoid_warnings=1
 
 Si deshabilitamos el BT también podemos deshabilitar los servicios asociados:
 ```
-sudo systemctl disable bluetooth
+sudo systemctl disable bluetooth hciuart
 ```
 
 ### Pasar /tmp a tmpfs
