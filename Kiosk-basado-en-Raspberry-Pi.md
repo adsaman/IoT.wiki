@@ -122,7 +122,17 @@ root@raspberrypi:/usr/share/plymouth/themes# cat /boot/cmdline.txt
 dwc_otg.lpm_enable=0 console=serial0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait quiet splash plymouth.ignore-serial-consoles
 ```
 
-## Deshabilitar SSH y habilitar espera por red al arrancar
+## Deshabilitar SSH
 
 ```
+sudo systemctl disable ssh
+```
+
+## Habilitar espera por red al arrancar
+
+```
+pi@raspberrypi:~ $ cat /etc/systemd/system/dhcpcd.service.d/wait.conf 
+[Service]
+ExecStart=
+ExecStart=/sbin/dhcpcd -q -w
 ```
